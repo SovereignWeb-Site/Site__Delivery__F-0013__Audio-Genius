@@ -4,6 +4,8 @@ F-0013: an Audio Genius promotional reel: a tour of the product from its public 
 
 **State:** on the Factory board (row `audiogenius-reel`), Package (v2); not signed off; the music pick and open calls are with Dinis. Nothing here is published (Pages off) until Dinis reviews the exact version. Nothing beyond the recorded consent (`consent.json`) is shown.
 
+**Not live yet:** the `base_url` address in `delivery.json` does not serve anything: Pages is off and publishing waits on Dinis's yes on the exact version. Please do not share that address yet.
+
 ## Where this came from
 Moved on 6 Dec 2026 from SovereignWeb-Site/Site__Factory, dev at 66dd9da, at Dinis's yes (move plan: SovereignWebsite/Site__Agent__Conductor site/factory/dinis-cruz/cl-4/services/move-plan.md). Site__Factory's git history was not rewritten: the same files, media included, are there up to 66dd9da.
 
