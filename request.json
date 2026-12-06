@@ -1,0 +1,35 @@
+{
+  "id": "F-0013",
+  "service": "video",
+  "title": "Audio Genius promotional reel: a tour of the product and its features, ending with the founder, the expert and entrepreneur behind it, from its public website only; music by ElevenLabs and Suno; the making-of on the page",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-05T10:53Z",
+  "asked_note": "about 10:53Z, from the brief that quotes him",
+  "words": "[Redacted from this public repository at 11:14Z on 5 Dec 2026: Dinis's dictated brief includes private remarks, and he asked that nothing from what he told the team be used. Summary: a promotional reel for Audio Genius (https://www.audio-genius.com/), telling the story of the product and of its founder as a subject-matter expert and entrepreneur; music tried with ElevenLabs first and one song with Suno; Dinis listens before any download; shown as a deliverable with the making-of, as for F-0012. The verbatim words are at the source below.]",
+  "source": "Dinis Cruz in cl-8.maestro gen 8's session (session_015gaHddDA93qgsLf63rJ7Yk), about 10:53Z 5 Dec 2026, quoted verbatim in SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/cl-8/briefs/2026-12-05__audio-genius-reel.md (5e542b1)",
+  "words_2": "[Summary, as this file is rendered on public pages: Dinis answered yes, asked that only the founder's public website be used and nothing from what he told the team, and described the reel as a tour of Audio Genius and its features, a selling pitch, ending with who is behind it as an expert and entrepreneur. Verbatim in consent.json and at the source event.]",
+  "source_2": "Dinis Cruz in cl-8.services.audiogenius gen 1's session (https://claude.ai/code/session_015gaHdaMrwS4PYYJgYYYoVz), event 051623b1-1868-4a45-9af9-ce706d639655, 2026-12-05T11:00:40Z",
+  "topic": "videos and music",
+  "asker_kind": "dinis",
+  "input": "The public website https://www.audio-genius.com/ (home, FAQ, security, pricing, help); the newsroom article https://newsroom.sgit.ai/articles/the-expert-founders.html",
+  "deliverable": [
+    "a reel promoting Audio Genius: a tour of the product and its features, a selling pitch, ending with who is behind it, an expert and entrepreneur",
+    "music: ElevenLabs first, and one Suno song; Dinis listens before any download",
+    "the making-of on the delivery page, as for F-0012"
+  ],
+  "rules": [
+    "only materials from the public website; nothing from what Dinis told the team (his words, 11:00:40Z)",
+    "facts about Audio Genius only from its public pages, quoted in sources.json",
+    "no price, no customer named, no claim beyond the public pages",
+    "no face, voice or AI likeness of the founder",
+    "nothing public before Dinis's yes on the exact version; no paid run or download without a quote and his yes",
+    "media only through the media agents, quoted first"
+  ],
+  "owner": "cl-8.services.audiogenius@dinis gen 1",
+  "conductor": "cl-8.services.conductor@dinis gen 4",
+  "board_id": "audiogenius-reel",
+  "status": "scoped",
+  "updated": "2026-12-05T11:05Z",
+  "owner_session": "https://claude.ai/code/session_015gaHdaMrwS4PYYJgYYYoVz",
+  "words_redacted": true
+}
